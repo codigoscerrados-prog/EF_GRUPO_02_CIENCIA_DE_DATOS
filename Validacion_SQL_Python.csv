@@ -1,0 +1,7 @@
+﻿Indicador,SQL Server,Python,Diferencia,Estado
+Registros,121317.0,121317.0,0.0,CONFORME
+Pedidos únicos,31465.0,31465.0,0.0,CONFORME
+Clientes únicos,19119.0,19119.0,0.0,CONFORME
+Productos vendidos,266.0,266.0,0.0,CONFORME
+Unidades vendidas,274914.0,274914.0,0.0,CONFORME
+Ingresos,109846381.425,109846381.42499998,-1.4901161193847656e-08,CONFORME
